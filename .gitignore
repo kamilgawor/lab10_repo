@@ -1,1 +1,9 @@
 .dvcignore
+
+#Ignore files inside data/
+data/**
+
+#Allow DVC metadata 
+!data/**/
+!data/**/*.dvc
+*.cache
