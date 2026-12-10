@@ -1,0 +1,5 @@
+[core]
+    remote = storage
+['remote "storage"']
+    url = ssh://gawork@ssh.mini.pw.edu.pl:/infra/
+    user = gawork
